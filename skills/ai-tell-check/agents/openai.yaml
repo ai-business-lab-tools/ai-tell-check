@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Tell Check"
+  short_description: "Find AI tells without flattening the writer's voice."
+  brand_color: "#0B1E38"
+  default_prompt: "Use $ai-tell-check to audit this draft and preserve the writer's facts, intent, and voice."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,37 @@
+{
+  "name": "ai-tell-check",
+  "version": "2.1.0",
+  "description": "Detect and remove observable AI-writing tells while preserving truth and voice.",
+  "author": {
+    "name": "AI Business Lab",
+    "url": "https://github.com/ai-business-lab-tools"
+  },
+  "homepage": "https://github.com/ai-business-lab-tools/ai-tell-check",
+  "repository": "https://github.com/ai-business-lab-tools/ai-tell-check",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "ai-tells",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI Tell Check",
+    "shortDescription": "Find AI-writing tells without flattening voice.",
+    "longDescription": "Audit or edit prose for 29 observable AI-writing patterns, then verify the result with a deterministic scanner and a manual editorial gate.",
+    "developerName": "AI Business Lab",
+    "category": "Productivity",
+    "capabilities": [
+      "Analyze",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/ai-business-lab-tools/ai-tell-check",
+    "defaultPrompt": [
+      "Audit this draft for AI tells without rewriting it.",
+      "Remove AI tells while preserving the writer's voice.",
+      "Run the final AI-tell preflight on this draft."
+    ],
+    "brandColor": "#0B1E38"
+  }
+}
