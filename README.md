@@ -12,7 +12,7 @@ The package works in three modes:
 
 Give a skills-compatible AI platform this instruction:
 
-> Install the Agent Skill named `ai-tell-check` from `https://github.com/ai-business-lab-tools/ai-tell-check` into my personal skills library. Preserve the full folder structure, review the bundled script before enabling it, and report the installed version and source commit. If this platform does not support Agent Skills, tell me what it supports instead of claiming the installation succeeded.
+> Install the Agent Skill in the skills/ai-tell-check folder of https://github.com/ai-business-lab-tools/ai-tell-check into my personal skills library, preserving the folder structure. Review scripts/scan_ai_tells.py before enabling it; it should read one file and write nothing. If you cannot write to my skills library yourself, package the complete folder in this platform’s skill-file format, hand it to me, and tell me exactly where to click to add it. Report the outcome in one of three forms—installed, packaged for me to add, or unsupported—along with the version, the source commit or release tag, and one request I can make in a new session to confirm the skill loads. Never report an install you cannot verify.
 
 The portable skill lives in [`skills/ai-tell-check`](skills/ai-tell-check). The repository also includes an OpenAI plugin manifest for packaging and future directory distribution across ChatGPT and Codex. The manifest is not a one-command Codex installer; public plugin installation requires submission to OpenAI's universal plugin directory. Installation commands vary by platform, and a product that does not support the open Agent Skills format may require a manual prompt, custom instruction, or different package.
 
